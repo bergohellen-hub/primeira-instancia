@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------------------
+# Configuração única da revista Primeira Instância.
+#
+# Publicar um artigo novo não pede editar este arquivo: basta criar um
+# arquivo em artigos/<edição>/. Veja artigos/_modelo.qmd e
+# paginas/como-publicar.qmd.
+# ---------------------------------------------------------------------------
+
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "artigos/**/*.qmd"
+    - "edicoes/*.qmd"
+    - "paginas/*.qmd"
+    - "!README.md"
+
+website:
+  title: "Primeira Instância"
+  description: "Revista dos TCCs do curso de Direito — Afya São João del-Rei"
+  site-url: "https://bergohellen-hub.github.io/primeira-instancia/"
+
+  navbar:
+    title: "Primeira Instância"
+    left:
+      - href: index.qmd
+        text: Início
+      - href: edicoes.qmd
+        text: Edições
+      - href: paginas/como-publicar.qmd
+        text: "Como Publicar"
+      - href: paginas/sobre.qmd
+        text: Sobre
+    right:
+      - icon: github
+        href: https://github.com/bergohellen-hub/primeira-instancia
+        aria-label: Repositório no GitHub
+
+  page-footer:
+    center: "Primeira Instância · Curso de Direito · Afya São João del-Rei"
+    background: light
+
+  search:
+    location: navbar
+    type: overlay
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-title: "Nesta página"
+    anchor-sections: true
+    smooth-scroll: true
+    link-external-newwindow: true
+    fig-align: center
+
+lang: pt

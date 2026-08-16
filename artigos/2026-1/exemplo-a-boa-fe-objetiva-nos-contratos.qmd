@@ -1,0 +1,68 @@
+---
+title: "A Boa-Fé Objetiva como Limite à Autonomia Privada nos Contratos Civis"
+autor: "Exemplo — substitua por um artigo real"
+orientador: "Nome do orientador"
+description: "Artigo de exemplo — apague esta pasta quando publicar os primeiros TCCs de verdade."
+resumo: "Este é um artigo de exemplo, criado para mostrar como uma página de artigo fica pronta: com a ficha de autoria, o resumo em destaque e o texto abaixo. Ele analisa, a título de ilustração, a função da boa-fé objetiva (art. 422 do Código Civil) como limite à autonomia privada na formação e execução dos contratos."
+palavras-chave: "boa-fé objetiva, autonomia privada, direito contratual, Código Civil"
+date: 2026-08-18
+categories: ["Direito Civil"]
+---
+
+::: {.destaque}
+**Este artigo é um exemplo.** Ele existe só para mostrar como uma página
+fica depois de publicada — a ficha com autor e orientador, o resumo em
+destaque, o texto abaixo. Quando o primeiro TCC de verdade estiver pronto,
+apague este arquivo (ou a pasta inteira `2026-1`, se preferir recomeçar do
+zero) e siga o passo a passo em **Como Publicar**.
+:::
+
+::: {.ficha-artigo}
+Autor(a)
+: {{< meta autor >}}
+
+Orientador(a)
+: {{< meta orientador >}}
+
+Palavras-chave
+: {{< meta palavras-chave >}}
+:::
+
+::: {.destaque}
+**Resumo.** {{< meta resumo >}}
+:::
+
+## Introdução
+
+O princípio da boa-fé objetiva, positivado no artigo 422 do Código Civil de
+2002, impõe às partes contratantes um padrão de conduta pautado pela
+lealdade e pela cooperação — não apenas na execução do contrato, mas também
+em sua formação e em sua fase pós-contratual. Este artigo examina, de forma
+ilustrativa, como esse princípio atua como limite à autonomia privada.
+
+## Desenvolvimento
+
+A autonomia privada, embora continue sendo um dos pilares do direito
+contratual, deixou de ser absoluta com a funcionalização social do
+contrato. A boa-fé objetiva se manifesta em deveres anexos — informação,
+cuidado, cooperação — cujo descumprimento pode gerar responsabilidade civil
+mesmo sem violação de uma cláusula expressa.
+
+### Os deveres anexos
+
+Doutrina e jurisprudência reconhecem, a partir da boa-fé objetiva, deveres
+que não decorrem diretamente do texto do contrato, mas da própria natureza
+da relação obrigacional.
+
+## Considerações finais
+
+A boa-fé objetiva consolidou-se como instrumento de controle da autonomia
+privada, reequilibrando relações contratuais sem esvaziar a liberdade de
+contratar.
+
+## Referências
+
+CÓDIGO CIVIL. Lei nº 10.406, de 10 de janeiro de 2002.
+
+MARTINS-COSTA, Judith. *A boa-fé no direito privado*. São Paulo: Revista
+dos Tribunais, 1999.

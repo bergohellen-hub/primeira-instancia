@@ -1,0 +1,176 @@
+/*-- scss:defaults --*/
+
+// ---------------------------------------------------------------------------
+// Paleta da Primeira Instância.
+//
+// Azul-tinta (a cor da assinatura em documentos oficiais) como base dos
+// títulos e links; vinho como acento — a cor da encadernação de códigos e
+// repertórios jurídicos; um dourado envelhecido, usado com parcimônia, para
+// o número da edição e pequenos detalhes, como o relevo dourado de uma
+// lombada. Fundo branco-frio, sem o tom "papel envelhecido" — é uma revista
+// em atividade, não um arquivo histórico.
+// ---------------------------------------------------------------------------
+
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap');
+
+$pi-tinta:          #1B2A4A;   // azul-tinta — títulos, navbar, links
+$pi-tinta-clara:    #EAEEF5;   // fundo suave, tags de mês/edição
+$pi-vinho:          #7A2E3D;   // acento — encadernação jurídica
+$pi-vinho-claro:    #F6E9EC;   // fundo das caixas de destaque
+$pi-dourado:        #9C7A32;   // detalhe — número de edição, divisores
+$pi-cinza-texto:    #4A5062;   // corpo de texto, com leve viés azulado
+$pi-cinza-borda:    #E2E5EA;
+
+$pi-fundo:          #FBFBFC;
+$pi-titulo:         #1B2A4A;
+
+// Bootstrap / Quarto
+$primary:            $pi-tinta;
+$body-bg:            $pi-fundo;
+$body-color:         $pi-cinza-texto;
+$link-color:         $pi-vinho;
+$link-hover-color:   darken($pi-vinho, 10%);
+$border-color:       $pi-cinza-borda;
+
+$font-family-serif:  "PT Serif", Georgia, 'Times New Roman', serif;
+$font-family-sans-serif: "PT Sans", Helvetica, Arial, -apple-system, BlinkMacSystemFont, sans-serif;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 700;
+$headings-color:     $pi-titulo;
+$font-size-root:     17px;
+
+$navbar-bg:          $pi-tinta;
+$navbar-fg:          #ffffff;
+$navbar-hl:          #ffffff;
+
+$code-color:         $pi-vinho;
+$toc-color:          $pi-tinta;
+
+
+/*-- scss:rules --*/
+
+body {
+  font-family: $font-family-sans-serif;
+}
+
+// --- barra de navegação -----------------------------------------------------
+.navbar {
+  border-bottom: 3px solid $pi-dourado;
+}
+.navbar .nav-link {
+  font-family: $font-family-sans-serif;
+  font-weight: 600;
+  font-size: .92rem;
+}
+.navbar .nav-link:hover,
+.navbar .dropdown-item:hover {
+  color: $pi-dourado !important;
+}
+
+// --- título das páginas ------------------------------------------------------
+#title-block-header {
+  background: linear-gradient(135deg, $pi-tinta 0%, #24365e 100%);
+  border-bottom: 4px solid $pi-dourado;
+  border-radius: 10px 10px 0 0;
+  padding: 40px 34px 32px;
+  margin-bottom: 34px;
+  color: #ffffff;
+}
+#title-block-header .title {
+  font-family: $font-family-serif;
+  color: #ffffff;
+  font-size: 2.25rem;
+  line-height: 1.15;
+}
+#title-block-header .subtitle {
+  color: #cdd6e8;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1.05rem;
+  margin-top: .4rem;
+}
+#title-block-header .description {
+  color: #cdd6e8;
+}
+#title-block-header a { color: #ffffff; text-decoration: underline; }
+
+h2, h3 { font-family: $font-family-serif; color: $pi-tinta; }
+h2 {
+  border-bottom: 1px solid $pi-cinza-borda;
+  padding-bottom: .3rem;
+  margin-top: 2.3rem;
+}
+
+// --- selo da edição (ex.: "Edição 2026.1") -----------------------------------
+.selo-edicao {
+  display: inline-block;
+  background: $pi-tinta;
+  color: #ffffff;
+  border-left: 4px solid $pi-dourado;
+  font-family: $font-family-sans-serif;
+  font-weight: 700;
+  font-size: .78rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 0 4px 4px 0;
+  margin-bottom: 14px;
+}
+
+// --- ficha do artigo (autor, orientador, palavras-chave) ---------------------
+.ficha-artigo {
+  background: $pi-tinta-clara;
+  border: 1px solid $pi-cinza-borda;
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin: 20px 0 28px;
+  font-size: .92rem;
+}
+.ficha-artigo dt {
+  font-family: $font-family-sans-serif;
+  font-weight: 700;
+  color: $pi-tinta;
+  font-size: .74rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+.ficha-artigo dt:first-child { margin-top: 0; }
+.ficha-artigo dd { margin-left: 0; margin-bottom: 0; }
+
+// --- resumo em destaque -------------------------------------------------------
+.destaque {
+  background: $pi-vinho-claro;
+  border-left: 4px solid $pi-vinho;
+  border-radius: 0 8px 8px 0;
+  padding: 16px 20px;
+  margin: 20px 0;
+  color: #4a1f28;
+  font-size: .96rem;
+}
+.destaque > :first-child { margin-top: 0; }
+.destaque > :last-child { margin-bottom: 0; }
+
+// --- cartões da vitrine (listagem de artigos) --------------------------------
+.quarto-grid-item .card-title {
+  font-family: $font-family-serif;
+  color: $pi-tinta;
+  font-size: 1.08rem;
+  line-height: 1.3;
+}
+.quarto-grid-item .card-text {
+  font-size: .85rem;
+  color: $pi-cinza-texto;
+}
+.quarto-grid-item .listing-categories .listing-category {
+  background: $pi-tinta-clara;
+  color: $pi-tinta;
+  border: none;
+  border-radius: 3px;
+  font-size: .64rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  opacity: 1;
+}

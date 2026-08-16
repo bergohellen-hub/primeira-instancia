@@ -1,0 +1,23 @@
+---
+title: "Edição 2026.1"
+subtitle: "Primeira Instância"
+description: "Artigos publicados na edição 2026.1 da revista Primeira Instância."
+numero: 1
+toc: false
+listing:
+  id: edicao
+  contents: "../artigos/2026-1/*.qmd"
+  type: grid
+  grid-columns: 3
+  fields: [image, title, description, categories, date]
+  sort: "date asc"
+  page-size: 30
+  image-height: "172px"
+---
+
+::: {.selo-edicao}
+Edição 2026.1
+:::
+
+::: {#edicao}
+:::

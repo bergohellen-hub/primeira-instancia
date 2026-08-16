@@ -1,0 +1,9 @@
+# site gerado — é construído pelo GitHub Actions a cada push, não se versiona
+/_site/
+/.quarto/
+*_files/
+
+# sistema
+.DS_Store
+
+**/*.quarto_ipynb

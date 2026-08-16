@@ -1,0 +1,19 @@
+---
+title: "Edições"
+subtitle: "Todos os números já publicados"
+description: "As edições semestrais da revista Primeira Instância."
+toc: false
+listing:
+  id: todas-edicoes
+  contents: "edicoes/*.qmd"
+  type: default
+  fields: [title, subtitle, description, date]
+  sort: "numero desc"
+  page-size: 30
+---
+
+Uma edição nova nasce assim que você cria o arquivo dela em `edicoes/` —
+esta lista se monta sozinha, sem precisar editar mais nada.
+
+::: {#todas-edicoes}
+:::

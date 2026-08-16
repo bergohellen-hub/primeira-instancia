@@ -1,0 +1,86 @@
+---
+# ┌────────────────────────────────────────────────────────────────────────┐
+# │  MODELO DE ARTIGO — copie este arquivo, não o edite.                    │
+# │  O nome começa com _ , então ele não vira página do site.               │
+# │                                                                         │
+# │  Como usar: copie este arquivo para dentro da pasta da edição           │
+# │  (artigos/2026-1/, artigos/2026-2/...), renomeie e preencha.            │
+# │  Apague as linhas que começam com # — são só explicação.                │
+# └────────────────────────────────────────────────────────────────────────┘
+
+# ---- OBRIGATÓRIO --------------------------------------------------------
+
+# O título do artigo/TCC. Aparece no cartão e no topo da página.
+title: "Escreva aqui o título do artigo"
+
+# Nome do aluno autor. Se houver mais de um: "Fulano de Tal e Ciclana de Tal"
+autor: "Nome do aluno"
+
+# Nome do professor orientador.
+orientador: "Nome do orientador"
+
+# A frase curta que aparece no cartão da vitrine.
+description: "Uma linha dizendo do que trata o artigo"
+
+# O resumo/abstract, em um parágrafo. Escreva só aqui — ele aparece
+# sozinho na página do artigo, dentro da caixa de destaque logo abaixo
+# do título. Não precisa colar de novo no corpo do texto.
+resumo: "Cole aqui o resumo do TCC."
+
+# 3 a 5 termos, separados por vírgula, em uma frase só (não uma lista).
+palavras-chave: "termo 1, termo 2, termo 3"
+
+# A data de publicação NO SITE (não precisa ser a data da defesa).
+# Formato ano-mês-dia, sem aspas.
+date: 2026-08-18
+
+# ---- OPCIONAL -------------------------------------------------------------
+
+# Até duas áreas do Direito. Ajuda o leitor a filtrar por tema.
+# Ex.: Direito Civil, Direito Penal, Direito Constitucional,
+# Direito do Trabalho, Direito Administrativo, Direito Processual...
+# Não é uma lista fechada — use a que fizer sentido para o artigo.
+categories: ["Direito Civil"]
+
+# Uma imagem de capa, se tiver. Sempre começando com /capas/.
+image: /capas/nome-da-imagem.jpg
+
+---
+
+::: {.ficha-artigo}
+Autor(a)
+: {{< meta autor >}}
+
+Orientador(a)
+: {{< meta orientador >}}
+
+Palavras-chave
+: {{< meta palavras-chave >}}
+:::
+
+::: {.destaque}
+**Resumo.** {{< meta resumo >}}
+:::
+
+<!-- Se quiser disponibilizar o PDF completo do TCC (Drive, repositório
+     institucional...), apague este comentário e descomente a linha
+     abaixo, colando o link no lugar de "COLE-O-LINK-AQUI". -->
+<!-- [Baixar o TCC completo em PDF](COLE-O-LINK-AQUI) -->
+
+## Introdução
+
+Escreva aqui o texto do artigo, normalmente. Uma linha em branco separa
+um parágrafo do outro.
+
+## Desenvolvimento
+
+Continue nas seções que fizerem sentido para o seu TCC — use `##` para
+cada parte principal e `###` para subdivisões.
+
+## Considerações finais
+
+Feche o texto normalmente.
+
+## Referências
+
+Liste as referências bibliográficas no formato ABNT, uma por linha.

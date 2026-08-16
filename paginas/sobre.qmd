@@ -1,0 +1,34 @@
+---
+title: "Sobre a Revista"
+description: "O que é a Primeira Instância e quem edita a revista."
+toc: false
+---
+
+**Primeira Instância** é a revista de TCCs do curso de Direito da Afya São
+João del-Rei. O nome é um duplo sentido proposital: é o primeiro grau da
+Justiça — o ponto de partida de todo processo — e também o primeiro degrau
+da vida acadêmica de quem está publicando pela primeira vez.
+
+A revista existe para dar aos melhores Trabalhos de Conclusão de Curso um
+alcance maior do que o da banca examinadora, tornando pública uma produção
+acadêmica que, de outra forma, ficaria arquivada.
+
+## Como funciona
+
+A cada semestre, uma seleção de TCCs defendidos no curso é revisada,
+formatada e publicada em uma nova edição da revista. Não há submissão
+online: os textos chegam à editoria diretamente pelos professores
+orientadores.
+
+## Corpo editorial
+
+**Editora-chefe:** Hellen Bergo — professora de TCC, curso de Direito,
+Afya São João del-Rei.
+
+<!-- Se outros professores passarem a compor o corpo editorial, acrescente
+     aqui, no mesmo formato: **Cargo:** Nome — uma linha por pessoa. -->
+
+## Contato
+
+Dúvidas sobre a revista podem ser encaminhadas à editoria pelos canais
+institucionais do curso de Direito da Afya São João del-Rei.

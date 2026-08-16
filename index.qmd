@@ -1,0 +1,29 @@
+---
+title: "Primeira Instância"
+subtitle: "Revista dos TCCs do curso de Direito · Afya São João del-Rei"
+toc: false
+---
+
+::: {.destaque}
+**Primeira Instância** nasce como o primeiro grau de publicação acadêmica
+de quem está se formando: aqui, os melhores Trabalhos de Conclusão de Curso
+do Direito da Afya São João del-Rei ganham leitores para além da banca.
+:::
+
+A revista publica, em edições semestrais, uma seleção dos TCCs defendidos
+pelos alunos do curso, sob orientação do corpo docente. Conheça a edição
+mais recente ou veja todos os números já publicados.
+
+<!-- Quando uma edição nova for lançada, troque o link abaixo pela nova
+     (ex.: edicoes/2026-2.qmd) — é a única atualização manual que esta
+     página pede. -->
+
+[Ler a Edição 2026.1 →](edicoes/2026-1.qmd){.btn .btn-outline-primary role="button"}
+&nbsp;
+[Ver todas as edições →](edicoes.qmd){.btn .btn-outline-secondary role="button"}
+
+## Sobre a revista
+
+Saiba mais [sobre a revista e o corpo editorial](paginas/sobre.qmd), ou,
+se você é aluno do curso e quer publicar seu TCC, veja o passo a passo em
+[Como Publicar](paginas/como-publicar.qmd).

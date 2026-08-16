@@ -1,0 +1,39 @@
+---
+title: "Como Publicar"
+description: "Orientações para alunos do curso de Direito publicarem o TCC na revista."
+toc: false
+---
+
+::: {.destaque}
+**Só para os alunos do curso de Direito da Afya São João del-Rei.** A
+publicação depende da indicação do professor orientador — não é uma
+submissão aberta.
+:::
+
+## O que preparar
+
+- O texto completo do TCC, já defendido e aprovado
+- Um **resumo** de até 15 linhas
+- De 3 a 5 **palavras-chave**
+- O nome completo do orientador
+
+## Formato
+
+Envie o texto em Word ou PDF, com as referências no padrão ABNT. Não é
+necessário formatar para o site — a editoria cuida disso na publicação.
+
+## Como enviar
+
+<!-- Preencha com o canal real: e-mail, pasta compartilhada, etc. -->
+Peça ao seu orientador para encaminhar o texto à editoria da revista,
+junto com a indicação de que o trabalho está pronto para publicação.
+
+## O que acontece depois
+
+1. A editoria confere o texto e o resumo
+2. O material é formatado para o site
+3. O artigo entra na próxima edição da revista (2026.1 ou 2026.2)
+4. Você recebe o link do artigo publicado
+
+Dúvidas podem ser tiradas diretamente com o professor orientador ou com a
+editoria — veja os contatos em [Sobre](sobre.qmd).
